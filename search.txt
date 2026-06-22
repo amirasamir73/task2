@@ -1,0 +1,47 @@
+Search
+
+في HTML/JS، لما بنقول Search غالبًا نتكلم عن حقل البحث (<input type="search">).
+بيكون زي أي حقل نص، بس متخصص للبحث.
+بعض المتصفحات بتدي له شكل مختلف (مثل X صغير لمسح النص).
+
+مثال:
+
+<input type="search" placeholder="ابحث هنا">
+
+2️-Cursor
+خاصية CSS بتتحكم في شكل مؤشر الفأرة لما يكون فوق عنصر معين.
+مثال: pointer بيخلي المؤشر شكل إيده (زي لما يكون فوق زرار).
+مثال: default بيخلي المؤشر العادي.
+
+button {
+  cursor: pointer;  المؤشر هيبقى يد 
+}
+div {
+  cursor: default;  المؤشر العادي 
+}
+
+3️-Object-fit & Object-position (للصور)
+خاصيتين في CSS للتحكم في طريقة عرض الصورة داخل عنصر معين:
+Object-fit
+
+بتحدد إزاي الصورة تتناسب مع الصندوق:
+
+cover → الصورة تغطي الصندوق بالكامل، ممكن يتقطع جزء منها.
+contain → الصورة كلها تظهر، ممكن يبقى فيه فراغ.
+fill → الصورة تتشدد عشان تملى الصندوق، ممكن تتشوه.
+none → الصورة تبقى بحجمها الطبيعي.
+img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+}
+ Object-position
+بتحدد موضع الصورة داخل الصندوق لما الصورة أكبر أو أصغر من الصندوق.
+مثال: center, top, bottom, left, right.
+img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  object-position: top right;
+}
+ يعني لو الصورة كبيرة، object-position: top right; هتخلي الجزء الظاهر يكون من فوق اليمين.
